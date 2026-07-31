@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — The Humans Behind Pawmatch</title>
+  <meta name="description" content="Meet the team of dog lovers, engineers, and designers building Pawmatch.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- STICKY NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🐾</div>
+        <span>Pawmatch</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="about-us.html" class="nav-link active">About Us</a></li>
+          <li><a href="register.html" class="btn btn-primary" style="padding: 10px 22px;">Join the Pack</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ABOUT US HERO HEADER -->
+  <section style="background: var(--color-yellow-soft); padding: 70px 0 50px; text-align: center;">
+    <div class="container reveal-on-scroll">
+      <span style="background: var(--color-white); color: var(--color-deep-blue); padding: 8px 20px; border-radius: 9999px; font-weight: 700; font-size: 0.9rem; box-shadow: var(--shadow-sm);">Our Team</span>
+      <h1 style="font-size: 3.2rem; margin-top: 16px;">The humans behind the pack</h1>
+      <p style="font-size: 1.2rem; color: var(--color-muted); max-width: 680px; margin: 16px auto 0; line-height: 1.7;">
+        We are a passionate team of dog parents, designers, and engineers dedicated to creating happier moments and safer playdates for pets everywhere. Hover or click on any card to learn more about us!
+      </p>
+    </div>
+  </section>
+
+  <!-- TEAM GRID SECTION (MATCHING WIREFRAME IMAGE 4) -->
+  <section style="padding: 80px 0; background: var(--color-white);">
+    <div class="container">
+      
+      <div class="team-grid">
+        
+        <!-- TEAM MEMBER 1 -->
+        <div class="team-card-wrapper reveal-on-scroll">
+          <div class="team-card">
+            <div class="team-card-front">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Alex Morgan CEO" class="team-avatar">
+              <h3 class="team-name">Alex Morgan</h3>
+              <div class="team-role">Founder & CEO</div>
+              <div style="font-size: 0.88rem; color: var(--color-muted);">Hover to flip bio 🔄</div>
+            </div>
+            <div class="team-card-back">
+              <h4 style="font-size: 1.4rem; color: var(--color-yellow-golden); margin-bottom: 4px;">Alex Morgan</h4>
+              <div class="team-pup-tag">Dog Parent to Barnaby 🦮</div>
+              <p class="team-bio">Built Pawmatch after getting frustrated trying to find compatible playmates for his energetic Golden Retriever. 10+ years in mobile product tech.</p>
+              <div class="team-socials">
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening LinkedIn...', '🔗')" class="social-icon">in</a>
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening Twitter...', '🐦')" class="social-icon">𝕏</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 2 -->
+        <div class="team-card-wrapper reveal-on-scroll">
+          <div class="team-card">
+            <div class="team-card-front">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Sarah Chen Designer" class="team-avatar">
+              <h3 class="team-name">Sarah Chen</h3>
+              <div class="team-role">Lead Product Designer</div>
+              <div style="font-size: 0.88rem; color: var(--color-muted);">Hover to flip bio 🔄</div>
+            </div>
+            <div class="team-card-back">
+              <h4 style="font-size: 1.4rem; color: var(--color-yellow-golden); margin-bottom: 4px;">Sarah Chen</h4>
+              <div class="team-pup-tag">Dog Parent to Mochi 🐶</div>
+              <p class="team-bio">Passionate about gamified UX, micro-interactions, and vibrant color palettes. Keeps Pawmatch feeling warm, friendly, and playful.</p>
+              <div class="team-socials">
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening Dribbble...', '🎨')" class="social-icon">🏀</a>
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening LinkedIn...', '🔗')" class="social-icon">in</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 3 -->
+        <div class="team-card-wrapper reveal-on-scroll">
+          <div class="team-card">
+            <div class="team-card-front">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Marcus Vance CTO" class="team-avatar">
+              <h3 class="team-name">Marcus Vance</h3>
+              <div class="team-role">Chief Technology Officer</div>
+              <div style="font-size: 0.88rem; color: var(--color-muted);">Hover to flip bio 🔄</div>
+            </div>
+            <div class="team-card-back">
+              <h4 style="font-size: 1.4rem; color: var(--color-yellow-golden); margin-bottom: 4px;">Marcus Vance</h4>
+              <div class="team-pup-tag">Dog Parent to Buster 🐕</div>
+              <p class="team-bio">Architect behind our real-time matching engine and location safety algorithms. Loves cloud infrastructure and park runs with Buster.</p>
+              <div class="team-socials">
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening GitHub...', '💻')" class="social-icon">🐙</a>
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening LinkedIn...', '🔗')" class="social-icon">in</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 4 (CHIEF TREAT OFFICER DOG!) -->
+        <div class="team-card-wrapper reveal-on-scroll">
+          <div class="team-card">
+            <div class="team-card-front">
+              <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=400&q=80" alt="Barnaby CTO Dog" class="team-avatar" style="border-color: var(--color-pink-pop);">
+              <h3 class="team-name">Barnaby</h3>
+              <div class="team-role">Chief Treat Officer 🍖</div>
+              <div style="font-size: 0.88rem; color: var(--color-muted);">Hover to flip bio 🔄</div>
+            </div>
+            <div class="team-card-back">
+              <h4 style="font-size: 1.4rem; color: var(--color-yellow-golden); margin-bottom: 4px;">Barnaby</h4>
+              <div class="team-pup-tag">Golden Retriever Legend 🥇</div>
+              <p class="team-bio">Chief Quality Inspector for belly rubs, tennis balls, and peanut butter treats. Inspires every single feature built in Pawmatch!</p>
+              <div class="team-socials">
+                <a href="#" onclick="event.stopPropagation(); showToast('Barnaby says Woof!', '🐾')" class="social-icon">🐶</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 5 -->
+        <div class="team-card-wrapper reveal-on-scroll">
+          <div class="team-card">
+            <div class="team-card-front">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="Elena Rostova Safety" class="team-avatar">
+              <h3 class="team-name">Elena Rostova</h3>
+              <div class="team-role">Head of Community & Safety</div>
+              <div style="font-size: 0.88rem; color: var(--color-muted);">Hover to flip bio 🔄</div>
+            </div>
+            <div class="team-card-back">
+              <h4 style="font-size: 1.4rem; color: var(--color-yellow-golden); margin-bottom: 4px;">Elena Rostova</h4>
+              <div class="team-pup-tag">Dog Parent to Daisy 🐩</div>
+              <p class="team-bio">Ensures every profile is verified and pet safety guidelines are upheld across all local parks and meetup locations.</p>
+              <div class="team-socials">
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening LinkedIn...', '🔗')" class="social-icon">in</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 6 -->
+        <div class="team-card-wrapper reveal-on-scroll">
+          <div class="team-card">
+            <div class="team-card-front">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="David Miller Developer" class="team-avatar">
+              <h3 class="team-name">David Miller</h3>
+              <div class="team-role">Lead Mobile Developer</div>
+              <div style="font-size: 0.88rem; color: var(--color-muted);">Hover to flip bio 🔄</div>
+            </div>
+            <div class="team-card-back">
+              <h4 style="font-size: 1.4rem; color: var(--color-yellow-golden); margin-bottom: 4px;">David Miller</h4>
+              <div class="team-pup-tag">Dog Parent to Rex 🐕‍🦺</div>
+              <p class="team-bio">Crafts smooth 60fps mobile interfaces, push notifications, and bluetooth playdate beacons for iOS and Android.</p>
+              <div class="team-socials">
+                <a href="#" onclick="event.stopPropagation(); showToast('Opening GitHub...', '💻')" class="social-icon">🐙</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="color: var(--color-white);">
+            <div class="nav-logo-icon">🐾</div>
+            <span>Pawmatch</span>
+          </a>
+          <p>The pet matchmaking app built for fun, adventure, and real-world playdates.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About the App</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="register.html">Register / Login</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Community</h4>
+          <ul class="footer-links">
+            <li><a href="#">Safety & Trust</a></li>
+            <li><a href="#">Dog Parks Directory</a></li>
+            <li><a href="#">Seasonal Events</a></li>
+            <li><a href="#">Leaderboards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Pet Guidelines</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Pawmatch Inc. All rights reserved.</div>
+        <div>Made with Golden Retriever Energy 🐾</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/flip-cards.js"></script>
+</body>
+</html>

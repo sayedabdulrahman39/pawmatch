@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawmatch — Find Your Dog's Tail-Wagging Match</title>
+  <meta name="description" content="Pawmatch is the premier dog dating and matchmaking app. Find local playdates, companions, and pack mates for your pet with fun season milestones.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- STICKY NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🐾</div>
+        <span>Pawmatch</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="about-us.html" class="nav-link">About Us</a></li>
+          <li><a href="register.html" class="btn btn-primary" style="padding: 10px 22px;">Join the Pack</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION (SOFT YELLOW TINT) -->
+  <section class="hero-section">
+    <!-- Floating background decorative paws -->
+    <div class="floating-paw paw-1">🐾</div>
+    <div class="floating-paw paw-2">🦴</div>
+    <div class="floating-paw paw-3">🐾</div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal-on-scroll">
+        <div class="hero-badge">
+          <span>💖</span> #1 Dog Matchmaking & Playdate App
+        </div>
+        <h1 class="hero-title">Find your dog's tail-wagging match</h1>
+        <p class="hero-subhead">
+          Turn pet socializing into an adventure. Discover local dogs, swipe on playdates, and unlock seasonal milestones together!
+        </p>
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn-primary">Join the Pack 🐾</a>
+        </div>
+      </div>
+
+      <!-- CURVED VIDEO CONTAINER -->
+      <div class="video-container-curved reveal-on-scroll">
+        <video autoplay loop muted playsinline poster="assets/hero-poster.jpg">
+          <source src="assets/hero-video.mp4" type="video/mp4">
+          <source src="assets/hero-video.mp4.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay-badge">
+          <div class="pulse-dot"></div>
+          <span>1,420+ Dogs Online Nearby</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALTERNATING DOG PROFILES GRID (MATCHING HOME PAGE WIREFRAME 2) -->
+  <section class="alternating-section">
+    <div class="container">
+      
+      <div style="text-align: center; max-width: 640px; margin: 0 auto 80px;" class="reveal-on-scroll">
+        <span style="color: var(--color-pink-pop); font-weight: 700; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 1px;">Interactive Profiles</span>
+        <h2 style="font-size: 2.6rem; margin-top: 8px;">Meet local pups looking for playdates</h2>
+        <p style="color: var(--color-muted); margin-top: 12px;">Hover or click on any dog card below to flip it and reveal their bio, energy level, and favorite treats!</p>
+      </div>
+
+      <!-- ROW 1: TEXT LEFT, FLIP CARD RIGHT -->
+      <div class="alternating-row reveal-on-scroll">
+        <div class="alternating-text">
+          <span style="background: var(--color-light-blue); color: var(--color-deep-blue); padding: 6px 14px; border-radius: 9999px; font-weight: 700; font-size: 0.85rem;">Step 01</span>
+          <h3 class="alternating-title" style="margin-top: 14px;">Swipe & Match based on temperament</h3>
+          <p class="alternating-desc">
+            No more awkward park introductions. Pawmatch matches dogs by age, activity level, and breed preference so every playdate starts with a happy tail wag.
+          </p>
+          <button onclick="showToast('Matched with Buddy! Sending a high-five...', '💖')" class="btn btn-pink">Send a Like ❤️</button>
+        </div>
+
+        <div class="flip-card-wrapper">
+          <div class="flip-card">
+            <div class="flip-card-front">
+              <div class="flip-card-image-wrap">
+                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80" alt="Buddy Golden Retriever">
+                <div class="flip-badge-match">💖 98% Match</div>
+              </div>
+              <div class="flip-card-front-info">
+                <div>
+                  <div class="flip-card-name">Buddy, 2</div>
+                  <div class="flip-card-sub">Golden Retriever • 1.2 miles away</div>
+                </div>
+                <div class="flip-hint-btn">🔄</div>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <div class="flip-back-header">
+                <h4 class="flip-back-title">About Buddy</h4>
+                <div class="flip-back-tag">High Energy • Park Runner</div>
+              </div>
+              <div class="flip-back-body">
+                <p>Loved playing fetch, swimming in lakes, and sharing peanut butter treats! Looking for an active buddy for weekend trails.</p>
+                <div class="stat-pill-group">
+                  <span class="stat-pill">🎾 Fetch Master</span>
+                  <span class="stat-pill">🏊 Water Dog</span>
+                  <span class="stat-pill">🐶 Kid Friendly</span>
+                </div>
+              </div>
+              <div class="flip-back-footer">
+                <button onclick="showToast('Liked Buddy!', '🐾')" class="btn btn-pink" style="flex: 1; padding: 10px;">Match Buddy</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROW 2: FLIP CARD LEFT, TEXT RIGHT -->
+      <div class="alternating-row reverse reveal-on-scroll">
+        <div class="flip-card-wrapper">
+          <div class="flip-card">
+            <div class="flip-card-front">
+              <div class="flip-card-image-wrap">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80" alt="Luna French Bulldog">
+                <div class="flip-badge-match">💖 94% Match</div>
+              </div>
+              <div class="flip-card-front-info">
+                <div>
+                  <div class="flip-card-name">Luna, 1.5</div>
+                  <div class="flip-card-sub">French Bulldog • 0.8 miles away</div>
+                </div>
+                <div class="flip-hint-btn">🔄</div>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <div class="flip-back-header">
+                <h4 class="flip-back-title">About Luna</h4>
+                <div class="flip-back-tag">Chill Vibes • Cafe Companion</div>
+              </div>
+              <div class="flip-back-body">
+                <p>Enjoys slow sunbathing sessions, gentle cafe strolls, and belly rubs. Looking for a calm dog to nap next to.</p>
+                <div class="stat-pill-group">
+                  <span class="stat-pill">☕ Cafe Pup</span>
+                  <span class="stat-pill">☀️ Sunbather</span>
+                  <span class="stat-pill">💤 Nap Expert</span>
+                </div>
+              </div>
+              <div class="flip-back-footer">
+                <button onclick="showToast('Liked Luna!', '🐾')" class="btn btn-pink" style="flex: 1; padding: 10px;">Match Luna</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alternating-text">
+          <span style="background: var(--color-yellow-soft); color: var(--color-deep-blue); padding: 6px 14px; border-radius: 9999px; font-weight: 700; font-size: 0.85rem;">Step 02</span>
+          <h3 class="alternating-title" style="margin-top: 14px;">Plan playdates & local park meetups</h3>
+          <p class="alternating-desc">
+            Schedule safe, verified park meetups using our built-in calendar and interactive dog park map. Coordinate with owners effortlessly.
+          </p>
+          <a href="about.html" class="btn btn-secondary">Explore Features →</a>
+        </div>
+      </div>
+
+      <!-- ROW 3: TEXT LEFT, FLIP CARD RIGHT -->
+      <div class="alternating-row reveal-on-scroll">
+        <div class="alternating-text">
+          <span style="background: var(--color-pink-soft); color: var(--color-pink-pop); padding: 6px 14px; border-radius: 9999px; font-weight: 700; font-size: 0.85rem;">Step 03</span>
+          <h3 class="alternating-title" style="margin-top: 14px;">Level up through seasonal journeys</h3>
+          <p class="alternating-desc">
+            Earn rewards, badges, and fun custom skins as your pup completes daily missions and unlocks new seasonal milestones!
+          </p>
+          <a href="register.html" class="btn btn-yellow">Start Your Journey 🏆</a>
+        </div>
+
+        <div class="flip-card-wrapper">
+          <div class="flip-card">
+            <div class="flip-card-front">
+              <div class="flip-card-image-wrap">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=80" alt="Milo Australian Shepherd">
+                <div class="flip-badge-match">💖 99% Match</div>
+              </div>
+              <div class="flip-card-front-info">
+                <div>
+                  <div class="flip-card-name">Milo, 3</div>
+                  <div class="flip-card-sub">Australian Shepherd • 2.1 miles away</div>
+                </div>
+                <div class="flip-hint-btn">🔄</div>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <div class="flip-back-header">
+                <h4 class="flip-back-title">About Milo</h4>
+                <div class="flip-back-tag">Agile Leader • Frisbee Champion</div>
+              </div>
+              <div class="flip-back-body">
+                <p>Super smart and active! Loves frisbee catches, obstacle courses, and trick training. Ready for an adventurous partner!</p>
+                <div class="stat-pill-group">
+                  <span class="stat-pill">🥏 Frisbee King</span>
+                  <span class="stat-pill">⚡ High Energy</span>
+                  <span class="stat-pill">🎓 Trick Trained</span>
+                </div>
+              </div>
+              <div class="flip-back-footer">
+                <button onclick="showToast('Liked Milo!', '🐾')" class="btn btn-pink" style="flex: 1; padding: 10px;">Match Milo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BANNER CTA -->
+  <section style="background: var(--color-deep-blue); color: var(--color-white); padding: 80px 0; text-align: center;">
+    <div class="container reveal-on-scroll">
+      <h2 style="color: var(--color-yellow-golden); font-size: 2.8rem; margin-bottom: 16px;">Ready to find your dog's pack?</h2>
+      <p style="font-size: 1.15rem; max-width: 600px; margin: 0 auto 36px; opacity: 0.9;">Join thousands of pet parents creating memorable playdates and lifelong friendships.</p>
+      <a href="register.html" class="btn btn-yellow" style="font-size: 1.1rem; padding: 16px 36px;">Create Free Account 🐾</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="color: var(--color-white);">
+            <div class="nav-logo-icon">🐾</div>
+            <span>Pawmatch</span>
+          </a>
+          <p>The pet matchmaking app built for fun, adventure, and real-world playdates.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About the App</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="register.html">Register / Login</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Community</h4>
+          <ul class="footer-links">
+            <li><a href="#">Safety & Trust</a></li>
+            <li><a href="#">Dog Parks Directory</a></li>
+            <li><a href="#">Seasonal Events</a></li>
+            <li><a href="#">Leaderboards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Pet Guidelines</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Pawmatch Inc. All rights reserved. Built with ❤️ for dogs everywhere.</div>
+        <div>Made with Golden Retriever Energy 🐾</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/flip-cards.js"></script>
+</body>
+</html>
